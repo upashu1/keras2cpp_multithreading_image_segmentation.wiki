@@ -1,6 +1,6 @@
-Welcome to the **keras2cpp_multithreading_image_segmentation** wiki!
+Welcome to the **keras2cpp multithreading image segmentation** wiki!
 
-Train your image segmentation model in keras and then Convert your keras model into C / C++ with multithreading to use directly with your c/c++ program. Very easy to use. Only contains 3 files
+Train your image segmentation model in keras and then Convert your keras model into C / C++ /vc++ with multithreading to use directly with your c/c++ program. Very easy to use. Only contains 3 files
 
 **1.  keras2cpp.py **- python code to convert your keras model into two text files
 
